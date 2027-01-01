@@ -21,18 +21,18 @@ Estudo Ciência da Computação na UTFPR, em Campo Mourão. Gosto de entender co
 
 ### [Dataset Integrity Auditor](https://github.com/MuriloRip/dataset-integrity-auditor)
 
-Audita dataset de imagens antes do treino: arquivo corrompido, duplicata exata ou visual, vazamento entre treino, validação e teste, e classe desbalanceada.
+Audita dataset de imagens antes do treino: arquivo corrompido, duplicata exata, visual ou recortada, vazamento entre treino, validação e teste, manifesto e classe desbalanceada.
 
-**Python** · relatório HTML, JSON, CSV e SARIF
+**Python** · v6.0.0 · 75 testes · HTML, JSON, CSV e SARIF
 
 </td>
 <td width="50%" valign="top">
 
 ### [CaptionQC](https://github.com/MuriloRip/captionqc)
 
-Confere se legenda SRT ou VTT dá para ler de verdade: velocidade, duração, tamanho da linha, sobreposição e intervalo entre falas.
+Confere se legenda dá para ler de verdade e compara sincronia entre arquivos: velocidade, duração, linha, sobreposição, ritmo e deriva.
 
-**Python** · arquivo único ou lote
+**Python** · v6.0.0 · 121 testes · SRT, VTT, ASS, TTML e SBV
 
 </td>
 </tr>
@@ -41,12 +41,19 @@ Confere se legenda SRT ou VTT dá para ler de verdade: velocidade, duração, ta
 
 ### [CNAB Veritas](https://github.com/MuriloRip/cnab-veritas)
 
-Valida arquivo CNAB 240 antes do envio ao banco: estrutura, contagens, somatórios e erro com linha, coluna e campo.
+Valida arquivo CNAB 240 antes do envio ao banco: estrutura, contagens, somatórios, anonimização e erro com linha, coluna e campo. Lê arquivo grande em streaming.
 
-**Python** · relatório HTML, JSON e CSV
+**Python** · v4.0.0 · 47 testes · HTML, JSON, CSV e SARIF
 
 </td>
 <td width="50%" valign="top">
+
+### Como eu construo
+
+Escopo fechado, exemplo reproduzível, teste automatizado e limite escrito no README. Prefiro uma ferramenta pequena que aguenta uso real a um sistema grande pela metade.
+
+**Backend** · sistemas · automação
+
 </td>
 </tr>
 </table>
